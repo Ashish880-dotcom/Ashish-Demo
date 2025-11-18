@@ -1,3 +1,3 @@
 # Ashish-Demo
 This is my first Git Repository <br>
-Author - Ashish Chaudhary
+Author - Ashish (Kumar) Chaudhary
